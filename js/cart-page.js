@@ -53,23 +53,6 @@ function crearFilaCarrito(item) {
     return fila;
 }
 
-function calcularTotales(carrito) {
-    const subtotal = carrito.reduce(
-        (acc, item) => acc + (item.price * item.quantity),
-        0
-    );
-
-    const iva = subtotal * 0.12;
-
-    const total = subtotal + iva;
-
-    return {
-        subtotal,
-        iva,
-        total
-    };
-}
-
 function renderizarCarritoPagina() {
     const contenedor = document.querySelector("#carrito-items");
     const carrito = obtenerCarrito();

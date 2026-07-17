@@ -12,3 +12,22 @@ function truncarTexto(texto, maxLength = 80) {
         ? texto.slice(0, maxLength) + "..." 
         : texto;
 }
+
+function calcularTotales(carrito) {
+
+    const subtotal = carrito.reduce(
+        (acc, item) => acc + (item.price * item.quantity),
+        0
+    );
+
+    const iva = subtotal * 0.12;
+
+    const total = subtotal + iva;
+
+
+    return {
+        subtotal,
+        iva,
+        total
+    };
+}
