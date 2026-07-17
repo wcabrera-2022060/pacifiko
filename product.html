@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle del producto</title>
+
+    <!-- Bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Store
+            </a>
+
+            <a href="cart.html" class="btn btn-outline-primary">
+                Carrito
+            </a>
+
+        </div>
+    </nav>
+
+    <main class="container py-4">
+
+        <a href="index.html" class="btn btn-secondary mb-4">
+            Volver
+        </a>
+
+        <!-- Aquí product-detail.js inserta el detalle -->
+        <div id="detalle-producto" class="row">
+
+        </div>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/product-detail.js"></script>
+
+</body>
+
+</html>
