@@ -24,7 +24,7 @@ function renderizarDetalle(producto, contenedor) {
             </p>
 
             <h4 class="fw-bold">
-                $${formatearPrecio(producto.price)}
+                ${formatearPrecio(producto.price)}
             </h4>
 
             <button id="btn-agregar-carrito" class="btn btn-primary">
@@ -59,28 +59,20 @@ async function inicializarDetalle() {
         const mensaje = document.querySelector("#mensaje-carrito");
 
         btnAgregar.addEventListener("click", async () => {
+
             try {
                 await agregarAlCarrito(producto);
 
-                mensaje.innerHTML = `
-                    <span class="text-success">
-                        Agregado al carrito ✓
-                    </span>
-                `;
+                const modal = new bootstrap.Modal(
+                    document.querySelector("#modalCarrito")
+                );
 
-                setTimeout(() => {
-                    mensaje.innerHTML = "";
-                }, 2000);
+                modal.show();
 
             } catch (error) {
                 console.error("Error al agregar al carrito:", error);
-
-                mensaje.innerHTML = `
-                    <span class="text-danger">
-                        No se pudo agregar al carrito.
-                    </span>
-                `;
             }
+
         });
 
     } catch (error) {

@@ -20,7 +20,7 @@ function crearCardProducto(producto) {
                 <h6 class="card-title">${producto.title}</h6>
 
                 <p class="card-text fw-bold mt-auto">
-                    $${formatearPrecio(producto.price)}
+                    ${formatearPrecio(producto.price)}
                 </p>
 
                 <a href="product.html?id=${producto.id}"
