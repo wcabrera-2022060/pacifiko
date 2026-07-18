@@ -2,6 +2,8 @@
 
 Aplicación web de e-commerce desarrollada con JavaScript vanilla que consume **Fake Store API** para mostrar productos, gestionar un carrito de compras y simular un proceso completo de checkout.
 
+> 🌐 Demo en vivo: [pacifiko.vercel.app](https://pacifiko.vercel.app/)
+
 ## Funcionalidades
 
 * **Listado de productos**: grid dinámico de productos con imagen, nombre y precio. Incluye carga progresiva mediante botón "Cargar más".
